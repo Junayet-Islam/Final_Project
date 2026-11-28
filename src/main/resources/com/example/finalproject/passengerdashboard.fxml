@@ -72,6 +72,7 @@
             <Button layoutX="455.0" layoutY="643.0" mnemonicParsing="false" onAction="#cancelTicket" text="Cancel Ticket" />
             <Button layoutX="557.0" layoutY="51.0" mnemonicParsing="false" onAction="#searchLaunches" text="Search" />
             <Button layoutX="627.0" layoutY="51.0" mnemonicParsing="false" onAction="#clearSearch" text="Clear" />
+            <Button layoutX="726.0" layoutY="20.0" mnemonicParsing="false" onAction="#goToFinance" text="Go to Finance Officer" />
          </children>
       </AnchorPane>
    </children>

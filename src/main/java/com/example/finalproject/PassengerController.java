@@ -6,6 +6,12 @@ import javafx.scene.control.*;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
 
 import java.time.LocalDate;
 
@@ -438,18 +444,18 @@ public class PassengerController {
     @FXML
     private void cancelTicket() {
 
-            Booking booking =
-                    bookingTable.getSelectionModel().getSelectedItem();
+        Booking booking =
+                bookingTable.getSelectionModel().getSelectedItem();
 
-            if (booking == null) {
-                showMessage("Please select a ticket first.");
-                return;
-            }
+        if (booking == null) {
+            showMessage("Please select a ticket first.");
+            return;
+        }
 
-            if (booking.getStatus().equals("Cancelled")) {
-                showMessage("This ticket is already cancelled.");
-                return;
-            }
+        if (booking.getStatus().equals("Cancelled")) {
+            showMessage("This ticket is already cancelled.");
+            return;
+        }
 
 
         Alert confirmation = new Alert(Alert.AlertType.CONFIRMATION);
@@ -467,6 +473,25 @@ public class PassengerController {
             bookingTable.refresh();
 
             showMessage("Ticket cancelled successfully.");
+
+        }
+    }
+    @FXML
+    private void goToFinance(ActionEvent event) {
+        try {
+            FXMLLoader loader = new FXMLLoader(
+                    getClass().getResource("financedashboard.fxml"));
+
+            Parent root = loader.load();
+
+            Stage stage = (Stage) ((Node) event.getSource())
+                    .getScene().getWindow();
+
+            stage.setScene(new Scene(root));
+            stage.setTitle("Finance Officer Management");
+
+        } catch (Exception e) {
+            e.printStackTrace();
         }
     }
 }

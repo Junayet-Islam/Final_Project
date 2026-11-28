@@ -50,6 +50,7 @@
             <TextField fx:id="searchTicketField" layoutX="14.0" layoutY="454.0" promptText="Search Payment by Ticket ID" />
             <Button layoutX="182.0" layoutY="454.0" mnemonicParsing="false" onAction="#searchPayment" text="Search Payment" />
             <Button layoutX="344.0" layoutY="404.0" mnemonicParsing="false" onAction="#calculateTotalRevenue" text="Calculate Total Revenue" />
+            <Button layoutX="789.0" layoutY="17.0" mnemonicParsing="false" onAction="#goToPassenger" text="Go to Passenger" />
          </children>
       </AnchorPane>
    </children>

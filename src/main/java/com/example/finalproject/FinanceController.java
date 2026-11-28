@@ -6,6 +6,10 @@ import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
 
 public class FinanceController {
 
@@ -165,6 +169,25 @@ public class FinanceController {
 
         public String getStatus() {
             return status;
+        }
+
+    }
+
+    @FXML
+    private void goToPassenger() {
+        try {
+            FXMLLoader loader = new FXMLLoader(
+                    getClass().getResource("passengerdashboard.fxml"));
+
+            Parent root = loader.load();
+
+            Stage stage = (Stage) paymentTable.getScene().getWindow();
+
+            stage.setScene(new Scene(root));
+            stage.setTitle("Passenger Management");
+
+        } catch (Exception e) {
+            e.printStackTrace();
         }
     }
 }
