@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="791.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Junayet.OperationalManager.tripBookingStatusViewController">
+   <children>
+      <Text layoutX="188.0" layoutY="67.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Trip Booking Status">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="110.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Search Schedule Trip:" />
+      <TextField fx:id="bookingTripSearchTextField" layoutX="176.0" layoutY="93.0" prefHeight="26.0" prefWidth="217.0" />
+      <Button layoutX="415.0" layoutY="94.0" mnemonicParsing="false" onAction="#searchBookingTripButton" text="Search" />
+      <Text layoutX="37.0" layoutY="156.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Scheduled Trips" />
+      <TableView fx:id="bookingTripTableView" layoutX="33.0" layoutY="173.0" prefHeight="118.0" prefWidth="533.0">
+         <columns>
+            <TableColumn fx:id="bookingTripIDTC" prefWidth="128.79998779296875" text="Trip ID" />
+            <TableColumn fx:id="bookingTripLaunchTC" prefWidth="151.20001220703125" text="Launch" />
+            <TableColumn fx:id="bookingTripRouteTC" prefWidth="100.0" text="Route" />
+            <TableColumn fx:id="bookingTripDateTC" prefWidth="153.60003662109375" text="Date" />
+         </columns>
+      </TableView>
+      <Label fx:id="errorMessageLabel" layoutX="125.0" layoutY="126.0" prefHeight="18.0" prefWidth="249.0" />
+      <Text layoutX="37.0" layoutY="334.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Total Booked Seats:" />
+      <Text layoutX="337.0" layoutY="333.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available Seats:" />
+      <Label fx:id="totalBookedSeatsLabel" layoutX="33.0" layoutY="366.0" prefHeight="87.0" prefWidth="250.0" />
+      <Label fx:id="availableSeatsLabel" layoutX="337.0" layoutY="358.0" prefHeight="87.0" prefWidth="250.0" />
+      <Text layoutX="47.0" layoutY="492.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Filter Booking:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="47.0" layoutY="519.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Booking Status:" />
+      <Text layoutX="333.0" layoutY="519.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Passenger Status:" />
+      <ComboBox fx:id="bookingStatusFilterComboBox" layoutX="50.0" layoutY="530.0" prefWidth="150.0" />
+      <ComboBox fx:id="passengerStatusFilterComboBox" layoutX="336.0" layoutY="530.0" prefWidth="150.0" />
+      <Text layoutX="54.0" layoutY="611.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Booking Records" />
+      <TableView fx:id="tripBookingTableView" layoutX="50.0" layoutY="628.0" prefHeight="118.0" prefWidth="533.0">
+         <columns>
+            <TableColumn fx:id="bookingIDTC" prefWidth="88.00000381469727" text="Booking ID" />
+            <TableColumn fx:id="passengerNameTC" prefWidth="110.39996337890625" text="Passenger Name" />
+            <TableColumn fx:id="bookingStatusTC" prefWidth="94.39994812011719" text="Booking Status" />
+            <TableColumn fx:id="passengerStatusTC" prefWidth="124.00006103515625" text="Passenger Status" />
+            <TableColumn fx:id="bookedSeatsTC" prefWidth="124.00006103515625" text="Booked Seats" />
+         </columns>
+      </TableView>
+      <Button layoutX="250.0" layoutY="572.0" mnemonicParsing="false" onAction="#applyBookingFilterButton" text="Apply FIlter" />
+      <Label fx:id="bookingStatusErrorLabel" layoutX="79.0" layoutY="758.0" prefHeight="18.0" prefWidth="423.0" />
+   </children>
+</AnchorPane>

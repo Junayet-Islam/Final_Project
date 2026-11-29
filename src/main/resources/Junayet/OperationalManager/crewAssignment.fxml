@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="503.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Junayet.OperationalManager.crewAssignmentViewController">
+   <children>
+      <Text layoutX="201.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Crew Assignment">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="62.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Schedule Trip" />
+      <ComboBox fx:id="crewTripComboBox" layoutX="209.0" layoutY="86.0" prefWidth="150.0" />
+      <Text layoutX="60.0" layoutY="140.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Captain:" />
+      <ComboBox fx:id="captainComboBox" layoutX="209.0" layoutY="123.0" prefWidth="150.0" />
+      <Text layoutX="62.0" layoutY="179.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Crew Member:" />
+      <CheckBox fx:id="crewMember1CheckBox" layoutX="211.0" layoutY="166.0" mnemonicParsing="false" text="Crew Member 1" />
+      <CheckBox fx:id="crewMember2CheckBox" layoutX="211.0" layoutY="192.0" mnemonicParsing="false" text="Crew Member 2" />
+      <CheckBox fx:id="crewMember3CheckBox" layoutX="211.0" layoutY="217.0" mnemonicParsing="false" text="Crew Member 3" />
+      <Button layoutX="87.0" layoutY="276.0" mnemonicParsing="false" onAction="#checkCrewAvailabilityButton" text="Check Availablity" />
+      <Button layoutX="226.0" layoutY="276.0" mnemonicParsing="false" onAction="#confirmCrewAssignmentButton" text="Confirm Assignment" />
+      <Label fx:id="errorMessageLabel" layoutX="81.0" layoutY="252.0" prefHeight="18.0" prefWidth="297.0" />
+      <Text layoutX="60.0" layoutY="335.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Assigned Crew">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TableView fx:id="crewAssignmentTableView" layoutX="26.0" layoutY="351.0" prefHeight="139.0" prefWidth="541.0">
+        <columns>
+          <TableColumn fx:id="crewTripTC" prefWidth="97.60003662109375" text="Crew Trip" />
+          <TableColumn fx:id="crewCaptainTC" prefWidth="154.39996337890625" text="Crew Captain" />
+            <TableColumn fx:id="crewMembersTC" prefWidth="288.79998779296875" text="Crew Members" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

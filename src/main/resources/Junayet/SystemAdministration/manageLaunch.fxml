@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="565.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Junayet.SystemAdministration.manageLaunchViewController">
+   <children>
+      <Text layoutX="191.0" layoutY="63.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Launch Management">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="47.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Launch ID" />
+      <TextField fx:id="LaunchIDTextField" layoutX="141.0" layoutY="86.0" />
+      <Text layoutX="47.0" layoutY="144.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Launch Name" />
+      <TextField fx:id="LaunchNameTextField" layoutX="141.0" layoutY="127.0" />
+      <Text layoutX="52.0" layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status" />
+      <Button layoutX="68.0" layoutY="267.0" mnemonicParsing="false" onAction="#handleAddNewLaunchButton" prefHeight="26.0" prefWidth="118.0" text="Add Launch">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Label fx:id="addErrorMessageLabel" layoutX="46.0" layoutY="237.0" prefHeight="18.0" prefWidth="318.0" text=" " />
+      <TableView fx:id="launchTableView" layoutX="22.0" layoutY="351.0" prefHeight="200.0" prefWidth="537.0">
+         <columns>
+            <TableColumn fx:id="launchIDTC" prefWidth="136.0" text="Launch ID" />
+            <TableColumn fx:id="launchNameTC" prefWidth="143.20001220703125" text="Launch Name" />
+            <TableColumn fx:id="launchCapacityTC" prefWidth="134.39996337890625" text="Capacity" />
+            <TableColumn fx:id="launchStatusTC" prefWidth="124.800048828125" text="Status" />
+         </columns>
+      </TableView>
+      <Text layoutX="52.0" layoutY="183.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Capacity:" />
+      <TextField fx:id="LaunchCapacityTextField" layoutX="141.0" layoutY="166.0" />
+      <ComboBox fx:id="launchStatusComboBox" layoutX="141.0" layoutY="205.0" prefWidth="150.0" />
+      <Button layoutX="324.0" layoutY="86.0" mnemonicParsing="false" onAction="#handleLaunchManagementGenerateIDButton" prefHeight="26.0" prefWidth="118.0" text="Generate ID">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="205.0" layoutY="267.0" mnemonicParsing="false" onAction="#handleUpdateLaunchButton" prefHeight="26.0" prefWidth="118.0" text="Update Launch">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Text layoutX="46.0" layoutY="333.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Launch Records">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

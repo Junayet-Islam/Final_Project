@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="operationalManagerBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="471.0" prefWidth="658.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Junayet.OperationalManager.operationalManagerDashboardViewController">
+   <top>
+      <AnchorPane prefHeight="70.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="37.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NODIFLOW">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Text>
+            <Button layoutX="500.0" layoutY="22.0" mnemonicParsing="false" onAction="#handleProfileButtonOnAction" text="Profile" />
+            <Button layoutX="569.0" layoutY="22.0" mnemonicParsing="false" onAction="#handleLogoutButtonOnAction" text="LogOut" />
+         </children>
+      </AnchorPane>
+   </top>
+   <left>
+      <VBox prefHeight="370.0" prefWidth="172.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#handleOperationalManagerDashBoardButton" prefHeight="40.0" prefWidth="193.0" text="Dashboard" />
+            <Button mnemonicParsing="false" onAction="#launchManagementButton" prefHeight="39.0" prefWidth="176.0" text="Launch Management" />
+            <Button mnemonicParsing="false" onAction="#launchRouteAssignmentButton" prefHeight="42.0" prefWidth="178.0" text="Launch-Route Assignment" />
+            <Button mnemonicParsing="false" onAction="#scheduleManagementButton" prefHeight="45.0" prefWidth="184.0" text="Schedule Management" />
+            <Button mnemonicParsing="false" onAction="#crewAssignmentButton" prefHeight="41.0" prefWidth="182.0" text="Crew Assignment" />
+            <Button mnemonicParsing="false" onAction="#tripManagementButton" prefHeight="37.0" prefWidth="191.0" text="Schedule/Trip Management" />
+            <Button mnemonicParsing="false" onAction="#launchAvailabilityButton" prefHeight="46.0" prefWidth="190.0" text="Launch Availability" />
+            <Button mnemonicParsing="false" onAction="#tripBookingStatusButton" prefHeight="49.0" prefWidth="202.0" text="Trip Booking Status" />
+            <Button mnemonicParsing="false" onAction="#operationsReportsButton" prefHeight="41.0" prefWidth="239.0" text="OperationRecords" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="operationalManagerDashboardBodyAnchorePane" prefHeight="310.0" prefWidth="511.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="37.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DashBoard">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="40.0" layoutY="80.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome" wrappingWidth="79.16424560546875">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Label fx:id="saLoggedinUsernameLabel" layoutX="123.0" layoutY="59.0" prefHeight="29.0" prefWidth="140.0" />
+         </children>
+      </AnchorPane>
+   </center>
+   <bottom>
+      <AnchorPane prefHeight="31.0" prefWidth="658.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="277.0" layoutY="20.0" strokeType="OUTSIDE" strokeWidth="0.0" text="© 2026 NODIFLOW" />
+         </children>
+      </AnchorPane>
+   </bottom>
+</BorderPane>

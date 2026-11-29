@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="585.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Junayet.OperationalManager.launchAvailabilityViewController">
+   <children>
+      <Text layoutX="193.0" layoutY="66.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Launch Availability">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="155.0" layoutY="121.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Travel Date:" />
+      <DatePicker fx:id="availabilityDatePicker" layoutX="270.0" layoutY="104.0" />
+      <ComboBox fx:id="availabilityRouteComboBox" layoutX="270.0" layoutY="150.0" prefHeight="26.0" prefWidth="175.0" />
+      <Text layoutX="155.0" layoutY="167.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Route:" />
+      <Label fx:id="availabilityErrorLabel" layoutX="150.0" layoutY="191.0" prefHeight="18.0" prefWidth="256.0" />
+      <Button layoutX="216.0" layoutY="220.0" mnemonicParsing="false" onAction="#searchAvailabilityButton" text="Check Availability" />
+      <Text layoutX="50.0" layoutY="285.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available &amp; Unavailable Launches:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TableView fx:id="availabilityTableView" layoutX="50.0" layoutY="305.0" prefHeight="149.0" prefWidth="484.0">
+        <columns>
+          <TableColumn fx:id="availabilityLaunchIDTC" prefWidth="120.0" text="Launch ID" />
+          <TableColumn fx:id="availabilityLaunchNameTC" prefWidth="212.0" text="Launch Name" />
+            <TableColumn fx:id="availabilityStatusTC" prefWidth="151.99993896484375" text="Availability" />
+        </columns>
+      </TableView>
+      <Text layoutX="50.0" layoutY="477.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Selected Launch Details">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <Label fx:id="selectedLaunchDetailsLabel" layoutX="50.0" layoutY="498.0" prefHeight="63.0" prefWidth="474.0" />
+   </children>
+</AnchorPane>

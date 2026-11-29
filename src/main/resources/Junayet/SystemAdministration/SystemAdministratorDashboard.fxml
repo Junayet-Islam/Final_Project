@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="adminDashboardBoarderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="471.0" prefWidth="658.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Junayet.SystemAdministration.SystemAdministratorDashBoardViewController">
+   <top>
+      <AnchorPane prefHeight="70.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="37.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NODIFLOW">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Text>
+            <Button layoutX="500.0" layoutY="22.0" mnemonicParsing="false" onAction="#handleProfileButtonOnAction" text="Profile" />
+            <Button layoutX="569.0" layoutY="22.0" mnemonicParsing="false" onAction="#handleLogoutButtonOnAction" text="LogOut" />
+         </children>
+      </AnchorPane>
+   </top>
+   <left>
+      <VBox prefHeight="377.0" prefWidth="147.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#handleAdminDashBoardButton" prefHeight="43.0" prefWidth="154.0" text="Dashboard" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardAddNewUserButton" prefHeight="42.0" prefWidth="158.0" text="Add New User" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardUpdateUserButton" prefHeight="45.0" prefWidth="154.0" text="Update User" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardAccountStatusButton" prefHeight="47.0" prefWidth="156.0" text="Account Status" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardManageUserRoleButton" prefHeight="42.0" prefWidth="169.0" text="Manage User Role" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardLaunchManagementButton" prefHeight="38.0" prefWidth="157.0" text="Launch Management" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardRouteManagementButton" prefHeight="47.0" prefWidth="160.0" text="Route Management" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardSystemRecordsButton" prefHeight="50.0" prefWidth="154.0" text="System Records" />
+            <Button mnemonicParsing="false" onAction="#handleDashboardSystemReportsButton" prefHeight="42.0" prefWidth="170.0" text="System Reports" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="dashboardBodyAnchorePane" prefHeight="310.0" prefWidth="511.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="37.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DashBoard">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="40.0" layoutY="80.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome" wrappingWidth="79.16424560546875">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Label fx:id="saLoggedinUsernameLabel" layoutX="123.0" layoutY="59.0" prefHeight="29.0" prefWidth="140.0" />
+         </children>
+      </AnchorPane>
+   </center>
+   <bottom>
+      <AnchorPane prefHeight="31.0" prefWidth="658.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="277.0" layoutY="20.0" strokeType="OUTSIDE" strokeWidth="0.0" text="© 2026 NODIFLOW" />
+         </children>
+      </AnchorPane>
+   </bottom>
+</BorderPane>
