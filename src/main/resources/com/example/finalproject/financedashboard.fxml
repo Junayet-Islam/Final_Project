@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject.FinanceController">
+   <children>
+      <AnchorPane layoutY="1.0" prefHeight="680.0" prefWidth="900.0">
+         <children>
+            <Label layoutX="287.0" layoutY="14.0" prefHeight="31.0" prefWidth="270.0" text="Finance Officer Management" textAlignment="CENTER">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </Label>
+            <Label layoutX="23.0" layoutY="63.0" prefHeight="26.0" prefWidth="165.0" text="Record Ticket Payment">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="23.0" layoutY="118.0" text="Ticket ID:" />
+            <TextField fx:id="ticketIdField" layoutX="83.0" layoutY="114.0" promptText="Enter Ticket ID" />
+            <Label layoutX="264.0" layoutY="118.0" text="Amount:" />
+            <TextField fx:id="amountField" layoutX="321.0" layoutY="114.0" promptText="Enter Amount" />
+            <Label layoutX="499.0" layoutY="118.0" text="Payment Method:" />
+            <TextField fx:id="paymentMethodField" layoutX="610.0" layoutY="114.0" promptText="Enter Payment Method" />
+             <Button fx:id="recordPaymentButton" layoutX="333.0" layoutY="171.0" mnemonicParsing="false" onAction="#recordPayment" prefHeight="26.0" prefWidth="166.0" text="Record Payment" />
+            <TableView fx:id="paymentTable" layoutX="6.0" layoutY="254.0" prefHeight="126.0" prefWidth="887.0">
+              <columns>
+                <TableColumn fx:id="ticketIdColumn" prefWidth="233.59999990463257" text="TIcket ID" />
+                <TableColumn fx:id="amountColumn" prefWidth="192.79998779296875" text="Amount" />
+                  <TableColumn fx:id="paymentMethodColumn" prefWidth="235.19998168945312" text="Payment Method" />
+                  <TableColumn fx:id="statusColumn" prefWidth="228.80010986328125" text="Status" />
+              </columns>
+            </TableView>
+            <Label layoutX="22.0" layoutY="217.0" text="Payment Records">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="14.0" layoutY="417.0" text="Search Payment by Ticket ID">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="searchTicketField" layoutX="14.0" layoutY="454.0" promptText="Search Payment by Ticket ID" />
+            <Button layoutX="182.0" layoutY="454.0" mnemonicParsing="false" onAction="#searchPayment" text="Search Payment" />
+            <Button layoutX="344.0" layoutY="404.0" mnemonicParsing="false" onAction="#calculateTotalRevenue" text="Calculate Total Revenue" />
+            <Button layoutX="789.0" layoutY="17.0" mnemonicParsing="false" onAction="#goToPassenger" text="Go to Passenger" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
